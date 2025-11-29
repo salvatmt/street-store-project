@@ -1,0 +1,7 @@
+# .gitignore
+# Dependencias de Node
+/node_modules
+# Variables de entorno locales
+.env
+# Archivos de log
+*.log
